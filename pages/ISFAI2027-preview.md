@@ -93,12 +93,48 @@ noindex             : true
       <div class="track"><span class="eyebrow">Track 02</span><h3>Student Poster Presentations</h3><p>Students are invited to present their research, including ongoing work, in the poster session. The session provides an opportunity to discuss ideas, receive feedback, and connect with the Israeli AI research community.</p></div>
     </div>
     <div class="panel">
-      <h3>Submission Guidelines</h3>
-      <p>Submission deadline: <strong>January 16, 2027.</strong></p>
-      <p>Submissions will be handled through Microsoft Conference Management Toolkit (CMT). The CMT submission link will be available shortly. Submission format and length requirements will be announced.</p>
-      <p>Authors will need a CMT account to submit their work. See the <a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">account creation instructions</a> and the <a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">submission instructions</a>.</p>
-      <p><strong>Please note:</strong> All participants, including authors submitting work, must register separately for the symposium. Submission does not constitute registration.</p>
-      <a href="https://forms.gle/eBL48cCZ8AcZsT7W8">Registration form</a>
+<h3>Submission Guidelines</h3>
+
+<p>
+  All submissions must be made through Microsoft CMT by
+  <strong>January 16, 2027</strong>.
+</p>
+
+<p>
+  ISFAI 2027 is a non-archival symposium, and submissions
+  will not be formally published.
+</p>
+
+<h4>Oral presentations</h4>
+
+<p>
+  Submissions should include an abstract of up to 1,000
+  words describing the research to be presented.
+  For work already accepted at a conference, please
+  indicate the conference name.
+</p>
+
+<h4>Student poster presentations</h4>
+
+<p>Submissions should include:</p>
+
+<ul>
+  <li>An abstract of up to 1,000 words describing the research.</li>
+  <li>Student's full name.</li>
+  <li>Academic status (undergraduate, MSc, or PhD).</li>
+  <li>Advisor(s)' full name(s).</li>
+  <li>Institutional affiliations of the student and advisor(s).</li>
+  <li>Expected time remaining until graduation.</li>
+</ul>
+
+<p>
+  <strong>Please note:</strong>
+  Submission does not constitute registration.
+  All participants, including presenting authors, must
+  complete the
+  <a href="https://forms.gle/eBL48cCZ8AcZsT7W8">registration form</a>
+  separately.
+</p>
     </div>
   </section>
   <section id="isfai-program">
