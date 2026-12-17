@@ -154,7 +154,7 @@ noindex             : true
   </section>
   <section id="isfai-venue">
     <h2>Venue</h2>
-    <p><strong>Faculty of Data and Decision Sciences</strong><br>Bloomfield building (room to be announced)<br>Technion &ndash; Israel Institute of Technology<br>Haifa, Israel</p><br>
+    <p><strong>Faculty of Data and Decision Sciences</strong><br>Bloomfield building, auditorium 100<br>Technion &ndash; Israel Institute of Technology<br>Haifa, Israel</p><br>
     <a href="https://www.google.com/maps/search/?api=1&amp;query=Faculty+of+Data+and+Decision+Sciences+Technion+Haifa">View venue on Google Maps</a>
   </section>
   <section id="isfai-organizers">
