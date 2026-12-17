@@ -111,7 +111,7 @@ noindex             : true
   Submissions should include an abstract of up to 1,000
   words describing the research to be presented.
   For work already accepted at a conference, please
-  indicate the conference name.
+  indicate the conference name, and attach the paper's draft.
 </p>
 
 <h4>Student poster presentations</h4>
