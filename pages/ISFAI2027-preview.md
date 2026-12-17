@@ -26,7 +26,8 @@ noindex             : true
 #isfai27 h3 { color:var(--navy); font-size:1.13rem; margin:5px 0 10px; }
 #isfai27 p { margin:0 0 14px; }
 #isfai27 .dates, #isfai27 .tracks, #isfai27 .people { display:grid; gap:12px; grid-template-columns:repeat(2,minmax(0,1fr)); }
-#isfai27 .dates { grid-template-columns:repeat(3,minmax(0,1fr)); }
+#isfai27 .dates { grid-template-columns:repeat(4,minmax(0,1fr)); }
+@media (min-width:601px) and (max-width:950px) { #isfai27 .dates { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 #isfai27 .date, #isfai27 .track, #isfai27 .person { border:1px solid var(--line); border-radius:4px; padding:18px; background:#fff; min-width:0; }
 #isfai27 .date { background:var(--pale); border-top:3px solid var(--blue); }
 #isfai27 .date strong { display:block; font-size:1.4rem; color:var(--blue); margin:6px 0 0; }
@@ -74,10 +75,10 @@ noindex             : true
     <h2>Important Dates</h2>
     <div class="dates">
       <div class="date"><span class="eyebrow">Paper submission</span><strong>January 16</strong>2027</div>
+      <div class="date"><span class="eyebrow">Acceptance notification</span><strong>January 23</strong>2027</div>
       <div class="date"><span class="eyebrow">Registration</span><strong>January 27</strong>2027</div>
       <div class="date"><span class="eyebrow">Symposium</span><strong>February 10</strong>2027</div>
     </div>
-    <p class="muted" style="margin-top:10px">Acceptance notification: to be announced.</p>
   </section>
   <section id="isfai-registration">
     <h2>Registration</h2>
@@ -93,11 +94,11 @@ noindex             : true
       <div class="track"><span class="eyebrow">Track 02</span><h3>Student Poster Presentations</h3><p>Students are invited to present their research, including ongoing work, in the poster session. The session provides an opportunity to discuss ideas, receive feedback, and connect with the Israeli AI research community.</p></div>
     </div>
     <div class="panel">
-<h3>Submission Guidelines</h3>
-
+      <h3>Submission Guidelines</h3>
 <p>
   All submissions must be made through Microsoft CMT by
   <strong>January 16, 2027</strong>.
+  Authors will be notified of acceptance by <strong>January 23, 2027</strong>.
 </p>
 
 <p>
@@ -111,7 +112,7 @@ noindex             : true
   Submissions should include an abstract of up to 1,000
   words describing the research to be presented.
   For work already accepted at a conference, please
-  indicate the conference name, and attach the paper's draft.
+  indicate the conference name.
 </p>
 
 <h4>Student poster presentations</h4>
@@ -136,6 +137,7 @@ noindex             : true
   separately.
 </p>
     </div>
+    <p class="muted">Microsoft CMT submission link: coming soon.</p>
   </section>
   <section id="isfai-program">
     <h2>Program at a Glance</h2>
