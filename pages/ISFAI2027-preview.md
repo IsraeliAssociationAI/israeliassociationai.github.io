@@ -76,8 +76,8 @@ noindex             : true
     <div class="dates">
       <div class="date"><span class="eyebrow">Paper submission</span><strong>January 16</strong>2027</div>
       <div class="date"><span class="eyebrow">Acceptance notification</span><strong>January 23</strong>2027</div>
-      <div class="date"><span class="eyebrow">Registration</span><strong>January 27</strong>2027</div>
-      <div class="date"><span class="eyebrow">Symposium</span><strong>February 10</strong>2027</div>
+      <div class="date"><span class="eyebrow">Registration deadline</span><strong>January 27</strong>2027</div>
+      <div class="date"><span class="eyebrow">Symposium day</span><strong>February 10</strong>2027</div>
     </div>
   </section>
   <section id="isfai-registration">
@@ -159,7 +159,7 @@ noindex             : true
   </section>
   <section id="isfai-organizers">
     <h2>Organizers</h2>
-    <div class="people"><div class="person"><h3>Ayal Taitler</h3><a href="mailto:ataitler@bgu.ac.il">ataitler@bgu.ac.il</a></div><div class="person"><h3>Nadav Merlis</h3><a href="mailto:nmerlis@technion.ac.il">nmerlis@technion.ac.il</a></div></div>
+    <div class="people"><div class="person"><h3><a href="https://ataitler.github.io/">Ayal Taitler</a></h3><a href="mailto:ataitler@bgu.ac.il">ataitler@bgu.ac.il</a></div><div class="person"><h3><a href="https://sites.google.com/view/nadav-merlis/">Nadav Merlis</a></h3><a href="mailto:nmerlis@technion.ac.il">nmerlis@technion.ac.il</a></div></div>
     <p style="margin-top:18px">We gratefully thank the Technion, and especially the Faculty of Data and Decision Sciences, for their generous financial and organizational support.</p>
   </section>
   <div class="ack"><p>The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p></div>
