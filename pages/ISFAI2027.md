@@ -4,8 +4,7 @@ title               : "ISFAI 2027"
 meta_title          : "ISFAI 2027"
 subheadline         : "The Israeli Symposium on the Foundations of Artificial Intelligence"
 teaser              : "ISFAI 2027"
-permalink           : "/events/ISFAI2027-preview/"
-noindex             : true
+permalink           : "/events/ISFAI2027/"
 ---
 
 <style>
