@@ -34,10 +34,10 @@ permalink           : "/membership/thank-you/"
       <h3>Registering for an IAAI event?</h3>
       <p>Membership and event registration are separate processes. If you joined or renewed your membership in order to attend an IAAI event, please return to the relevant event page and complete its registration form.</p>
     </div>
-    <div class="actions">
+    <!---<div class="actions">
       <a class="cta" href="https://iaai.org.il/">Return to the IAAI website</a>
       <a class="cta secondary" href="https://iaai.org.il/membership/">Membership information</a>
-    </div>
+    </div> --> 
     <p>Thank you,<br><strong>The IAAI Committee</strong></p>
   </div>
 </div>
