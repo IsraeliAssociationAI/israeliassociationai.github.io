@@ -136,7 +136,7 @@ permalink           : "/events/ISFAI2027/"
   separately.
 </p>
     </div>
-    <p class="muted">Microsoft CMT submission link: coming soon.</p>
+    <p class="muted"><a href=https://cmt3.research.microsoft.com/ISFAI2027>Microsoft CMT submission link</a></p>
   </section>
   <section id="isfai-program">
     <h2>Program at a Glance</h2>
